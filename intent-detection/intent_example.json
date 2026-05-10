@@ -1,0 +1,22 @@
+[
+  {
+    "query": "Where is my order #12345?",
+    "intent": "CheckOrderStatus"
+  },
+  {
+    "query": "Cancel my order #8899",
+    "intent": "CancelOrder"
+  },
+  {
+    "query": "Does iPhone 15 support wireless charging?",
+    "intent": "ProductInquiry"
+  },
+  {
+    "query": "My app is crashing when I login",
+    "intent": "TechnicalSupport"
+  },
+  {
+    "query": "Hello good morning",
+    "intent": "other"
+  }
+]
